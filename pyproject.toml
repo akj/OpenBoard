@@ -9,7 +9,7 @@ dependencies = [
     "appscript>=1.5.0; sys_platform == 'darwin'",
     "blinker>=1.9.0",
     "chess>=1.11.2",
-    "platformdirs>=4.14.5",
+    "platformdirs>=4.14.8",
     "pydantic>=2.13.5",
     "wxpython>=4.2.4",
 ]
